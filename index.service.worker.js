@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797425127|7610996';
+const CACHE_VERSION = '1797425413|10484456';
 /** @type {string} */
 const CACHE_PREFIX = 'Neon Sprint-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
